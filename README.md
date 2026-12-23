@@ -12,11 +12,9 @@
 
 两张图均为真实行情截取，仅展示公开市场数据。界面为简体中文。价格随时间变化，组件不提供交易执行或投资建议。
 
-<p align="center">
-  <a href="https://cdn.jsdelivr.net/gh/allensteveshaw/CS2Radar@0709e285f37b29ab97a73355362881223aa1606c/CS2Radar.mp4"><img src="https://raw.githubusercontent.com/allensteveshaw/CS2Radar/0709e285f37b29ab97a73355362881223aa1606c/CS2Radar-cover.png" width="720" alt="CS2Radar 与桌面大盘宣传片"></a>
-  <br>
-  <strong><a href="https://cdn.jsdelivr.net/gh/allensteveshaw/CS2Radar@0709e285f37b29ab97a73355362881223aa1606c/CS2Radar.mp4">▶ 观看 32 秒宣传片</a></strong> · <a href="https://raw.githubusercontent.com/allensteveshaw/CS2Radar/0709e285f37b29ab97a73355362881223aa1606c/CS2Radar.mp4">下载 MP4</a>
-</p>
+**32 秒产品演示** · [下载原版 MP4](https://raw.githubusercontent.com/allensteveshaw/CS2Radar/0709e285f37b29ab97a73355362881223aa1606c/CS2Radar.mp4)
+
+https://github.com/user-attachments/assets/5914ae77-5100-4bc7-bc65-ea0d5024c470
 
 小组件负责显示大盘行情。视频中的库存管理和可选 DeepSeek 分析功能位于 [CS2Radar 完整看板](https://github.com/allensteveshaw/CS2Radar)。
 
