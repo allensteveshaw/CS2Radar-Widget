@@ -12,6 +12,14 @@ Keep the CS2 market index in the corner of your desktop. Double-click to turn th
 
 Both screenshots show public market quotes at capture time. The interface is in Simplified Chinese. This independent project does not execute trades or provide investment advice.
 
+<p align="center">
+  <a href="https://cdn.jsdelivr.net/gh/allensteveshaw/CS2Radar@0709e285f37b29ab97a73355362881223aa1606c/CS2Radar.mp4"><img src="https://raw.githubusercontent.com/allensteveshaw/CS2Radar/0709e285f37b29ab97a73355362881223aa1606c/CS2Radar-cover.png" width="720" alt="CS2Radar and Widget video overview"></a>
+  <br>
+  <strong><a href="https://cdn.jsdelivr.net/gh/allensteveshaw/CS2Radar@0709e285f37b29ab97a73355362881223aa1606c/CS2Radar.mp4">▶ Watch the 32-second overview</a></strong> · <a href="https://raw.githubusercontent.com/allensteveshaw/CS2Radar/0709e285f37b29ab97a73355362881223aa1606c/CS2Radar.mp4">Download MP4</a>
+</p>
+
+The widget tracks the market index. Inventory tracking and optional DeepSeek analysis are available in the [full CS2Radar dashboard](https://github.com/allensteveshaw/CS2Radar).
+
 ## Quick start
 
 1. Download the EXE to a permanent folder. The build is unsigned. Check its SHA-256 with `Get-FileHash .\CS2Radar-Widget-x64.exe` before launching it.
